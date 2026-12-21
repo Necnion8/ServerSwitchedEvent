@@ -1,0 +1,4 @@
+name: ServerSwitchedEvent
+main: com.gmail.necnionch.myplugin.serverswitchedevent.bungee.ServerSwitchedEventPlugin
+version: 1.0.0
+author: Necnion8

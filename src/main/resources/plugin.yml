@@ -1,0 +1,8 @@
+name: ServerSwitchedEvent
+version: '${version}'
+
+main: com.gmail.necnionch.myplugin.serverswitchedevent.bukkit.ServerSwitchedEventPlugin
+api-version: '1.13'
+
+authors: [ Necnion8 ]
+website: https://github.com/Necnion8/ServerSwitchedEvent
